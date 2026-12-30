@@ -1,0 +1,16 @@
+{
+ "name": "flappybird",
+ "title": "Flappy Bird",
+ "version": "1.0.0",
+ "description": "Tap or press Space to fly through the gaps. Your best score is kept on the server.",
+ "author": "Salehin",
+ "icon": "🐦",
+ "logo_url": "logo.png",
+ "creator_link": "https://github.com/Salehin-07",
+ "docs_link": "https://github.com/Salehin-07/ra-app-flappybird#readme",
+ "tags": ["game", "arcade"],
+ "entry": "main.py",
+ "web": true,
+ "commands": [{"name": "flappy", "help": "show the Flappy Bird best score"}],
+ "rconsole": "1.10.0"
+}

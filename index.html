@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flappy Bird for Rconsole</title>
+<meta name="description" content="Fly through the gaps and beat your best score.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flappy Bird for Rconsole">
+<meta property="og:description" content="Fly through the gaps and beat your best score.">
+<meta property="og:image" content="https://raw.githubusercontent.com/Salehin-07/ra-app-flappybird/main/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/preview.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+  <h1>Flappy Bird</h1>
+  <div class="stage">
+    <canvas id="c" width="360" height="560" tabindex="0" aria-label="Game area. Press Space or tap to flap."></canvas>
+    <div id="panel" class="panel">
+      <p id="msg" role="status">Tap or press Space to fly</p>
+    </div>
+  </div>
+  <div class="buttons">
+    <button id="play">Start game</button>
+    <button id="pause" disabled>Pause</button>
+  </div>
+  <p>Best score <strong id="best">0</strong>. In the terminal: <code>flappy</code></p>
+</main>
+<script src="assets/game.js"></script>
+</body>
+</html>
