@@ -1,7 +1,7 @@
 {
  "name": "flappybird",
  "title": "Flappy Bird",
- "version": "1.0.0",
+ "version": "1.0.1",
  "description": "Tap or press Space to fly through the gaps. Your best score is kept on the server.",
  "author": "Salehin",
  "icon": "🐦",
